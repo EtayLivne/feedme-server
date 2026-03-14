@@ -1,0 +1,23 @@
+topics: ["inference", "serving", "optimizations", "evals", "tooling"]
+sources:
+  rss: 
+    pytorch: https://pytorch.org/blog/rss/
+    pyotrch_lightning: https://devblog.pytorchlightning.ai/feed
+    # huggingface: https://huggingface.co/blog/rss
+    # jax: https://jax.readthedocs.io/en/latest/whatsnew/rss.xml
+    towards_data_science: https://towardsdatascience.com/feed/
+    # nvidia: https://blogs.nvidia.com/blog/category/ai/feed/
+    google_ai: https://blog.google/technology/ai/rss/
+
+  # github: ["vllm-project/vllm", "microsoft/onnxruntime", "pytorch/pytorch"]
+  # pypi: ["vllm", "transformers", "flash-attn"]
+  # arxiv_queries: ["LLM inference optimization", "quantization serving"]
+ingest_schedule: daily
+digest_schedule: weekly
+limits:
+  per_source_per_week: 5
+  max_weekly_items: 50
+llm:
+  provider: "openai"
+  model: "gpt-4o-mini"  # cost‑efficient
+  max_tokens_per_day: 8000

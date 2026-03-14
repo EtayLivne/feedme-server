@@ -1,0 +1,23 @@
+# Systemd service file for running agentleman as a scheduled service
+# Install to: /etc/systemd/system/agentleman.service
+# Enable with: sudo systemctl enable agentleman.timer
+# Start with: sudo systemctl start agentleman.timer
+
+[Unit]
+Description=Agentleman News Ingestion
+After=network.target
+
+[Service]
+Type=oneshot
+User=your-user
+WorkingDirectory=/path/to/agentleman
+Environment="PATH=/path/to/agentleman/venv/bin:/usr/bin"
+ExecStart=/path/to/agentleman/venv/bin/ainow ingest --config conf.yaml --db data/agentleman.db --log-file logs/ingestion.log
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=agentleman
+
+[Install]
+WantedBy=multi-user.target

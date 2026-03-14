@@ -1,0 +1,15 @@
+# Systemd timer for running agentleman daily
+# Install to: /etc/systemd/system/agentleman.timer
+
+[Unit]
+Description=Run Agentleman News Ingestion Daily
+Requires=agentleman.service
+
+[Timer]
+# Run daily at 2 AM
+OnCalendar=daily
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

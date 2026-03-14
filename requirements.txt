@@ -2,3 +2,8 @@ fastapi==0.109.2
 uvicorn==0.27.1
 ollama==0.1.6
 pydantic==2.6.1
+httpx==0.26.0
+beautifulsoup4==4.12.3
+feedparser>=6.0.10
+pyyaml>=6.0.1
+sqlmodel>=0.0.14

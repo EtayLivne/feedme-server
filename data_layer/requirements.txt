@@ -1,0 +1,10 @@
+# Core dependencies
+feedparser>=6.0.10
+pyyaml>=6.0.1
+pydantic>=2.5.0
+
+# Database - SQLModel combines SQLAlchemy + Pydantic
+sqlmodel>=0.0.14
+
+# HTTP requests
+httpx>=0.25.2
