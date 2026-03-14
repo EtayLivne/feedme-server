@@ -1,0 +1,23 @@
+URL: https://en.wikipedia.org/wiki/Revlon,_Inc._v._MacAndrews_%26_Forbes_Holdings,_Inc.
+================================================================================
+
+**Summary of Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc.**
+
+In 1986, the Delaware Supreme Court issued a landmark decision in Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc., which has had a significant impact on corporate law and governance.
+
+**Main Topic:** The case revolves around a hostile takeover attempt by Pantry Pride for Revlon, Inc. and the subsequent actions of the Revlon board of directors to defend against it.
+
+**Key Points:**
+
+1. The Delaware Supreme Court ruled that when a company is "in play" and its sale or break-up is inevitable, the fiduciary duty of the board of directors shifts from protecting the company's interests to maximizing immediate stockholder value.
+2. The court declared that in such circumstances, the board's actions are not subject to the traditional business judgment rule but rather must be evaluated for reasonableness in relation to their obligation to maximize shareholder value.
+3. The decision led to a corporate takeover frenzy as directors believed they were compelled to conduct an auction whenever their corporation appeared to be "in play" to avoid violating their fiduciary duties.
+
+**Important Details:**
+
+* The case involved a complex series of events, including a hostile tender offer by Pantry Pride, a counter-offer by Revlon's board, and a leveraged buyout led by Forstmann Little.
+* The court found that the Revlon directors had breached their duty of loyalty by pursuing their personal interests rather than maximizing shareholder value.
+
+**Conclusion:**
+
+The Revlon decision has been instrumental in shaping corporate governance and takeover law. It emphasizes the importance of boards prioritizing shareholder value when a company is "in play" and highlights the need for directors to act with reasonableness and transparency in such situations.
